@@ -1,0 +1,17 @@
+
+{
+  "name": "PROSEGUR",
+  "short_name": "PROSEGUR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FBCB05",
+  "theme_color": "#FBCB05",
+  "icons": [
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "any",
+      "type": "image/png"
+    }
+  ]
+}
