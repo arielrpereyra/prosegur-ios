@@ -11,10 +11,12 @@
   <link rel="manifest" href="manifest.json">
   <meta name="theme-color" content="#FBCB05">
   <title>PROSEGUR</title>
+
   <style>
     * {
       box-sizing: border-box;
     }
+
     html, body {
       margin: 0;
       padding: 0;
@@ -23,6 +25,7 @@
       overflow: hidden;
       background: #FBCB05;
     }
+
     iframe {
       display: block;
       width: 100%;
@@ -30,12 +33,41 @@
       height: 100dvh;
       border: 0;
     }
+
+    .android-download {
+      position: fixed;
+      z-index: 9999;
+      top: max(12px, env(safe-area-inset-top));
+      right: 12px;
+      padding: 11px 16px;
+      border-radius: 25px;
+      background: #202020;
+      color: #FBCB05;
+      text-decoration: none;
+      font-family: Arial, sans-serif;
+      font-size: 13px;
+      font-weight: bold;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.3);
+    }
+
+    .android-download:active {
+      transform: scale(0.96);
+    }
   </style>
 </head>
+
 <body>
+
+  <a
+    class="android-download"
+    href="https://github.com/arielrpereyra/prosegur-ios/releases/download/v1.0.0/PROSEGUR-Android-v1.0.0.apk">
+    ANDROID · DESCARGAR
+  </a>
+
   <iframe
     src="https://script.google.com/macros/s/AKfycbxuOLFkjd9JHkL0ZyNqQd3vUjRbzNEmGStR8p598oCcWoGFkfRKLbzOwOjNn1GBtJhM/exec"
     allow="clipboard-read; clipboard-write">
   </iframe>
+
 </body>
 </html>
